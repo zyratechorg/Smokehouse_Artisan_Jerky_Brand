@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -82,22 +82,29 @@
     </header>
 
     <main class="site-main">
-      <section class="site-section pt-4 pb-0 center-sm" aria-labelledby="shop-hero">
-        <div class="container container-4k">
-          <div class="glass-panel overflow-hidden mb-5 reveal">
-            <div class="row g-0 align-items-center flex-lg-row-reverse">
-              <div class="col-lg-6"><div class="img-ratio img-ratio-hero mb-0"><img class="lazy img-cover" data-img="27" data-src="" alt="Shop smokehouse cuts" /></div></div>
-              <div class="col-lg-6 p-5 text-center">
-                <p class="section-eyebrow">Shop</p>
-                <h1 id="shop-hero" class="display-hero display-4">The jerky cellar</h1>
-                <p class="section-lead mx-auto mx-lg-0">Filter by mood — classic smoke, sweet lacquer, BBQ swagger, or forge heat.</p>
+      <section class="site-section shop-hero-full py-5 center-sm position-relative overflow-hidden" data-img="27" aria-labelledby="shop-hero">
+        <div class="hero-spotlight"></div>
+        <div class="container container-4k position-relative py-5">
+          <div class="row justify-content-center text-center">
+            <div class="col-lg-8 reveal">
+              <p class="section-eyebrow text-uppercase" style="letter-spacing: 0.2em; color: var(--burnt)">Shop</p>
+              <h1 id="shop-hero" class="display-hero display-3 mb-3">The Jerky Cellar</h1>
+              <p class="section-lead mx-auto mb-4" style="max-width: 600px;">Filter by mood — classic woodsmoke, sweet lacquer, BBQ swagger, or volcanic forge heat.</p>
+              
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#productCatalog" class="btn btn-brand-primary btn-lg px-4 py-3 d-inline-flex align-items-center gap-2 magnetic-target">
+                  <i data-lucide="shopping-bag" style="width: 1.1rem; height: 1.1rem;"></i>Order Current Batch
+                </a>
+                <a href="subscription.html" class="btn btn-brand-secondary btn-lg px-4 py-3 d-inline-flex align-items-center gap-2 magnetic-target">
+                  <i data-lucide="calendar" style="width: 1.1rem; height: 1.1rem;"></i>Subscribe & Save 15%
+                </a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="site-section-tight pt-0 center-sm" aria-label="Product catalog">
+      <section id="productCatalog" class="site-section-tight pt-0 center-sm" aria-label="Product catalog">
         <div class="container container-4k">
           <div class="d-flex flex-wrap justify-content-start justify-content-lg-center gap-2 mb-4 reveal" role="toolbar" aria-label="Filter products">
             <button type="button" class="btn btn-sm btn-brand-primary magnetic-target active" data-filter="all">All</button>
