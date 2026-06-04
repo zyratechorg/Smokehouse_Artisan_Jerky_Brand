@@ -24,7 +24,7 @@
     var desc = esc(p.desc.substring(0, 90));
     return (
       '<div class="col-sm-6 col-xl-4">' +
-      '  <article class="product-card float-card h-100 tilt-3d tilt-3d-inner" data-id="' +
+      '  <article class="product-card float-card h-100 tilt-3d tilt-3d-inner d-flex flex-column" data-id="' +
       esc(p.id) +
       '">' +
       '    <div class="img-ratio">' +
@@ -34,7 +34,7 @@
       name +
       '" loading="lazy" class="img-cover" />' +
       "    </div>" +
-      '    <div class="p-4 text-center text-lg-start">' +
+      '    <div class="p-4 text-center text-lg-start d-flex flex-column flex-grow-1">' +
       '      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center align-items-lg-start gap-2 mb-2">' +
       '        <h3 class="h5 mb-0">' +
       name +

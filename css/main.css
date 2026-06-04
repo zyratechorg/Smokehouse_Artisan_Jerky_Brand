@@ -1255,7 +1255,7 @@ html[dir="rtl"] i[data-lucide="chevron-left"], html[dir="rtl"] svg.lucide-chevro
 /* RTL Smoking Process Mobile Timelines */
 @media (min-width: 576px) and (max-width: 991.98px) {
   html[dir="rtl"] .process-track {
-    right: 2.75rem !important;
+    right: 3.25rem !important;
     left: auto !important;
   }
   html[dir="rtl"] .process-step-card {
@@ -1349,7 +1349,10 @@ html[dir="rtl"].light .cta-image-overlay {
               linear-gradient(0deg, rgba(255, 252, 248, 0.4) 0%, transparent 40%) !important;
 }
 
-
+/* RTL Footer Alignment Fix */
+html[dir="rtl"] .site-footer {
+  text-align: right !important;
+}
 
 /* 4K comfortable max width */
 .container-4k {
@@ -1761,9 +1764,14 @@ html.light .process-step-card:hover .process-card-content {
 
 /* Responsive vertical timeline for mobile */
 @media (max-width: 991.98px) {
+  .process-stepper-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
   .process-track {
     top: 2rem;
-    left: 2.75rem;
+    left: 3.25rem;
     bottom: 2rem;
     width: 2px;
     height: auto;
@@ -2035,6 +2043,22 @@ html.light .unbox-timeline-node {
 .unbox-timeline-node i, .unbox-timeline-node svg {
   width: 1.35rem;
   height: 1.35rem;
+}
+
+/* Burnt badge styling utility classes */
+.text-burnt {
+  color: var(--burnt) !important;
+}
+.bg-burnt {
+  background-color: var(--burnt) !important;
+}
+.bg-burnt.bg-opacity-10 {
+  background-color: rgba(196, 92, 38, 0.1) !important;
+}
+
+/* Light mode override to make burnt badge text black for contrast */
+html.light .badge.text-burnt {
+  color: #000000 !important;
 }
 
 
